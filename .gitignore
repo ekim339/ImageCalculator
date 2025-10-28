@@ -1,0 +1,48 @@
+# Large data files
+*.h5
+*.hdf5
+
+# Model files
+*.keras
+*.h5
+*.pb
+*.ckpt
+*.pth
+*.pt
+
+# Pickle files
+*.pkl
+*.pickle
+
+# Generated images and plots
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
